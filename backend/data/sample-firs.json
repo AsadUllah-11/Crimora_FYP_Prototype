@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "location": { "lat": 31.5282, "lng":  74.3414 },
+    "type": "Theft",
+    "timestamp": "2024-01-15T10:30:00Z",
+    "area": "Gulberg III",
+    "description": "Mobile phone theft reported",
+    "reportedBy": "Citizen",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 2,
+    "location": { "lat":  31.5038, "lng": 74.3345 },
+    "type": "Robbery",
+    "timestamp": "2024-01-15T14:20:00Z",
+    "area": "Defence (Cantt)",
+    "description": "Armed robbery at local shop",
+    "reportedBy": "Shop Owner",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  3,
+    "location":  { "lat": 31.5369, "lng": 74.3242 },
+    "type": "Burglary",
+    "timestamp": "2024-01-14T22:15:00Z",
+    "area":  "Iqbal Town",
+    "description": "House burglary, items stolen",
+    "reportedBy": "Resident",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 4,
+    "location": { "lat":  31.4697, "lng": 74.3903 },
+    "type": "Traffic Violation",
+    "timestamp": "2024-01-15T09:45:00Z",
+    "area": "DHA Phase 1",
+    "description": "Over-speeding violation",
+    "reportedBy": "Traffic Police",
+    "status": "Challan Issued"
+  },
+  {
+    "id":  5,
+    "location":  { "lat": 31.4825, "lng": 74.3239 },
+    "type": "Harassment",
+    "timestamp": "2024-01-14T18:30:00Z",
+    "area": "Model Town",
+    "description": "Street harassment complaint",
+    "reportedBy": "Citizen",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 6,
+    "location": { "lat": 31.5147, "lng": 74.3478 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T12:00:00Z",
+    "area": "Liberty Market",
+    "description": "Wallet theft in market area",
+    "reportedBy": "Citizen",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 7,
+    "location": { "lat":  31.5461, "lng": 74.3271 },
+    "type": "Fraud",
+    "timestamp": "2024-01-13T16:20:00Z",
+    "area": "Mall Road",
+    "description": "Online fraud case reported",
+    "reportedBy":  "Victim",
+    "status": "Investigation Started"
+  },
+  {
+    "id":  8,
+    "location":  { "lat": 31.5695, "lng": 74.3117 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T20:10:00Z",
+    "area": "Data Darbar",
+    "description": "Physical assault incident",
+    "reportedBy": "Victim",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  9,
+    "location":  { "lat": 31.4697, "lng": 74.2706 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-14T23:45:00Z",
+    "area": "Johar Town",
+    "description": "Drug possession case",
+    "reportedBy": "Police",
+    "status": "Arrested"
+  },
+  {
+    "id": 10,
+    "location": { "lat":  31.5285, "lng": 74.3420 },
+    "type":  "Robbery",
+    "timestamp": "2024-01-15T21:30:00Z",
+    "area": "Gulberg III",
+    "description":  "Street robbery reported",
+    "reportedBy": "Citizen",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 11,
+    "location": { "lat":  31.4589, "lng": 74.4008 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T03:20:00Z",
+    "area": "DHA Phase 2",
+    "description":  "Attempted house burglary",
+    "reportedBy": "Security Guard",
+    "status":  "FIR Registered"
+  },
+  {
+    "id": 12,
+    "location": { "lat": 31.5089, "lng": 74.3006 },
+    "type": "Theft",
+    "timestamp": "2024-01-15T11:15:00Z",
+    "area":  "Allama Iqbal Town",
+    "description": "Car accessories theft",
+    "reportedBy": "Car Owner",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 13,
+    "location": { "lat": 31.4897, "lng":  74.3381 },
+    "type": "Traffic Violation",
+    "timestamp": "2024-01-15T08:00:00Z",
+    "area": "Garden Town",
+    "description": "Red light violation",
+    "reportedBy": "Traffic Warden",
+    "status": "Challan Issued"
+  },
+  {
+    "id": 14,
+    "location": { "lat":  31.5486, "lng": 74.3189 },
+    "type": "Fraud",
+    "timestamp": "2024-01-13T14:30:00Z",
+    "area": "Shadman",
+    "description": "Property fraud case",
+    "reportedBy":  "Victim",
+    "status": "Investigation Started"
+  },
+  {
+    "id":  15,
+    "location":  { "lat": 31.5136, "lng": 74.3511 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T19:45:00Z",
+    "area": "MM Alam Road",
+    "description": "Road rage assault",
+    "reportedBy": "Witness",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 16,
+    "location": { "lat": 31.5204, "lng": 74.3487 },
+    "type": "Theft",
+    "timestamp": "2024-01-15T13:20:00Z",
+    "area": "Gulberg II",
+    "description": "Motorcycle theft",
+    "reportedBy": "Owner",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 17,
+    "location": { "lat": 31.4778, "lng": 74.4053 },
+    "type": "Burglary",
+    "timestamp": "2024-01-14T02:30:00Z",
+    "area": "DHA Phase 5",
+    "description": "Office burglary",
+    "reportedBy": "Security",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  18,
+    "location":  { "lat": 31.4316, "lng": 74.2764 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-15T01:15:00Z",
+    "area": "Faisal Town",
+    "description": "Drug peddling caught",
+    "reportedBy":  "Police Patrol",
+    "status": "Arrested"
+  },
+  {
+    "id": 19,
+    "location": { "lat": 31.5731, "lng": 74.3378 },
+    "type": "Harassment",
+    "timestamp": "2024-01-14T17:00:00Z",
+    "area": "Samanabad",
+    "description": "Workplace harassment",
+    "reportedBy": "Employee",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 20,
+    "location": { "lat": 31.5196, "lng": 74.3642 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T07:30:00Z",
+    "area": "Thokar Niaz Baig",
+    "description": "Wrong-way driving",
+    "reportedBy": "Traffic Police",
+    "status": "Challan Issued"
+  },
+  {
+    "id":  21,
+    "location":  { "lat": 31.5151, "lng": 74.3531 },
+    "type": "Theft",
+    "timestamp":  "2024-01-14T15:45:00Z",
+    "area": "Gulberg I",
+    "description": "Laptop theft from car",
+    "reportedBy":  "Vehicle Owner",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 22,
+    "location": { "lat": 31.4511, "lng": 74.4053 },
+    "type": "Burglary",
+    "timestamp": "2024-01-13T23:30:00Z",
+    "area": "DHA Phase 3",
+    "description": "Residential break-in",
+    "reportedBy": "Homeowner",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 23,
+    "location": { "lat": 31.4696, "lng": 74.4117 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T16:20:00Z",
+    "area": "DHA Phase 4",
+    "description": "Bicycle theft reported",
+    "reportedBy":  "Student",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 24,
+    "location": { "lat": 31.4847, "lng": 74.4231 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T10:15:00Z",
+    "area": "DHA Phase 6",
+    "description": "Illegal parking violation",
+    "reportedBy":  "Traffic Warden",
+    "status":  "Challan Issued"
+  },
+  {
+    "id": 25,
+    "location": { "lat": 31.4721, "lng": 74.3156 },
+    "type": "Harassment",
+    "timestamp":  "2024-01-14T19:00:00Z",
+    "area": "Model Town Ext",
+    "description": "Eve-teasing incident",
+    "reportedBy":  "Victim",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 26,
+    "location": { "lat": 31.4942, "lng": 74.2928 },
+    "type": "Robbery",
+    "timestamp": "2024-01-15T22:40:00Z",
+    "area": "Jubilee Town",
+    "description":  "Mobile snatching incident",
+    "reportedBy":  "Victim",
+    "status": "Under Investigation"
+  },
+  {
+    "id":  27,
+    "location":  { "lat": 31.5167, "lng": 74.2886 },
+    "type": "Theft",
+    "timestamp": "2024-01-14T14:30:00Z",
+    "area": "Muslim Town",
+    "description": "Shop theft reported",
+    "reportedBy":  "Shop Keeper",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  28,
+    "location":  { "lat": 31.5278, "lng": 74.2714 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T18:20:00Z",
+    "area": "Sabzazar",
+    "description":  "Fight between neighbors",
+    "reportedBy":  "Witness",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 29,
+    "location": { "lat": 31.4778, "lng": 74.2414 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T01:45:00Z",
+    "area": "EME Society",
+    "description": "Warehouse break-in",
+    "reportedBy": "Security",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 30,
+    "location": { "lat": 31.4889, "lng": 74.2556 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-15T02:30:00Z",
+    "area": "PIA Housing Society",
+    "description": "Drug dealing reported",
+    "reportedBy": "Anonymous",
+    "status": "Investigation Started"
+  },
+  {
+    "id": 31,
+    "location": { "lat": 31.4517, "lng": 74.2333 },
+    "type": "Theft",
+    "timestamp": "2024-01-15T12:45:00Z",
+    "area": "Wapda Town",
+    "description":  "Construction material theft",
+    "reportedBy": "Contractor",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 32,
+    "location": { "lat": 31.4639, "lng": 74.2486 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T09:20:00Z",
+    "area": "Tech Society",
+    "description": "Signal jumping",
+    "reportedBy": "Traffic Police",
+    "status":  "Challan Issued"
+  },
+  {
+    "id": 33,
+    "location": { "lat": 31.5404, "lng": 74.3116 },
+    "type": "Fraud",
+    "timestamp": "2024-01-13T11:30:00Z",
+    "area": "Lahore Cantonment",
+    "description": "ATM fraud case",
+    "reportedBy":  "Bank Customer",
+    "status": "Investigation Started"
+  },
+  {
+    "id": 34,
+    "location": { "lat": 31.5686, "lng": 74.3142 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T15:00:00Z",
+    "area": "Anarkali",
+    "description":  "Purse snatching in bazaar",
+    "reportedBy": "Victim",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 35,
+    "location": { "lat": 31.5747, "lng": 74.3217 },
+    "type": "Robbery",
+    "timestamp": "2024-01-15T20:45:00Z",
+    "area": "Lakshmi Chowk",
+    "description":  "Shop robbery at gunpoint",
+    "reportedBy": "Shop Owner",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  36,
+    "location":  { "lat": 31.5889, "lng": 74.3269 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-14T23:15:00Z",
+    "area": "Badami Bagh",
+    "description":  "Drug raid conducted",
+    "reportedBy":  "Police",
+    "status":  "Arrested"
+  },
+  {
+    "id": 37,
+    "location": { "lat": 31.5836, "lng": 74.3264 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T11:00:00Z",
+    "area": "Railway Station",
+    "description": "Luggage theft at station",
+    "reportedBy": "Passenger",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 38,
+    "location": { "lat": 31.5584, "lng": 74.2973 },
+    "type": "Assault",
+    "timestamp":  "2024-01-14T21:30:00Z",
+    "area": "Mozang",
+    "description": "Street fight incident",
+    "reportedBy":  "Local Resident",
+    "status":  "FIR Registered"
+  },
+  {
+    "id": 39,
+    "location": { "lat": 31.6117, "lng": 74.3683 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T04:00:00Z",
+    "area": "Shahdara",
+    "description":  "Factory burglary",
+    "reportedBy": "Watchman",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 40,
+    "location": { "lat": 31.5550, "lng": 74.2845 },
+    "type": "Harassment",
+    "timestamp": "2024-01-14T16:45:00Z",
+    "area": "Ravi Road",
+    "description": "Public harassment complaint",
+    "reportedBy":  "Citizen",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  41,
+    "location":  { "lat": 31.4753, "lng": 74.2586 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T13:50:00Z",
+    "area": "Kot Lakhpat",
+    "description":  "Industrial equipment theft",
+    "reportedBy": "Factory Owner",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 42,
+    "location": { "lat": 31.6069, "lng": 74.3417 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T08:40:00Z",
+    "area": "Shalimar Town",
+    "description": "Reckless driving",
+    "reportedBy": "Traffic Police",
+    "status": "Challan Issued"
+  },
+  {
+    "id": 43,
+    "location": { "lat": 31.5975, "lng": 74.3556 },
+    "type": "Robbery",
+    "timestamp": "2024-01-15T21:15:00Z",
+    "area": "Baghbanpura",
+    "description": "Motorcycle robbery",
+    "reportedBy":  "Victim",
+    "status": "Under Investigation"
+  },
+  {
+    "id":  44,
+    "location":  { "lat": 31.3861, "lng": 74.2192 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T02:00:00Z",
+    "area": "Valencia Town",
+    "description": "House break-in attempt",
+    "reportedBy":  "Resident",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  45,
+    "location":  { "lat": 31.3397, "lng": 74.1953 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T14:10:00Z",
+    "area": "Bahria Town",
+    "description":  "Vehicle parts theft",
+    "reportedBy": "Car Owner",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 46,
+    "location": { "lat": 31.4556, "lng": 74.3306 },
+    "type": "Fraud",
+    "timestamp":  "2024-01-13T10:00:00Z",
+    "area": "Sui Gas Society",
+    "description": "Real estate fraud",
+    "reportedBy": "Buyer",
+    "status": "Investigation Started"
+  },
+  {
+    "id": 47,
+    "location": { "lat": 31.5167, "lng": 74.3531 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T17:30:00Z",
+    "area": "Fortress Stadium",
+    "description": "Sports event fight",
+    "reportedBy":  "Security",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  48,
+    "location":  { "lat": 31.4878, "lng": 74.3428 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T12:30:00Z",
+    "area": "Barkat Market",
+    "description": "Shoplifting incident",
+    "reportedBy": "Store Manager",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 49,
+    "location": { "lat": 31.5089, "lng": 74.3444 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T09:00:00Z",
+    "area": "Main Boulevard",
+    "description": "Lane violation",
+    "reportedBy": "Traffic Warden",
+    "status":  "Challan Issued"
+  },
+  {
+    "id": 50,
+    "location": { "lat": 31.5006, "lng": 74.3261 },
+    "type": "Harassment",
+    "timestamp": "2024-01-14T18:00:00Z",
+    "area": "Jail Road",
+    "description": "Street harassment",
+    "reportedBy": "Victim",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 51,
+    "location": { "lat":  31.5288, "lng": 74.3418 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-15T00:30:00Z",
+    "area": "Gulberg III",
+    "description": "Drug possession arrest",
+    "reportedBy":  "Police",
+    "status":  "Arrested"
+  },
+  {
+    "id": 52,
+    "location": { "lat": 31.5042, "lng": 74.3348 },
+    "type": "Fraud",
+    "timestamp": "2024-01-13T15:45:00Z",
+    "area": "Defence (Cantt)",
+    "description": "Credit card fraud",
+    "reportedBy": "Bank Customer",
+    "status": "Investigation Started"
+  },
+  {
+    "id": 53,
+    "location": { "lat": 31.5372, "lng": 74.3245 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T10:30:00Z",
+    "area": "Iqbal Town",
+    "description": "No helmet violation",
+    "reportedBy": "Traffic Police",
+    "status": "Challan Issued"
+  },
+  {
+    "id": 54,
+    "location": { "lat": 31.4700, "lng": 74.3906 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T19:00:00Z",
+    "area": "DHA Phase 1",
+    "description": "Domestic dispute",
+    "reportedBy":  "Neighbor",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 55,
+    "location": { "lat": 31.4828, "lng": 74.3242 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T03:45:00Z",
+    "area": "Model Town",
+    "description": "Garage break-in",
+    "reportedBy": "Homeowner",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 56,
+    "location": { "lat": 31.5150, "lng": 74.3481 },
+    "type": "Robbery",
+    "timestamp": "2024-01-15T22:00:00Z",
+    "area": "Liberty Market",
+    "description": "Armed robbery at store",
+    "reportedBy": "Employee",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  57,
+    "location":  { "lat": 31.5464, "lng": 74.3274 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T13:00:00Z",
+    "area": "Mall Road",
+    "description": "Bag snatching",
+    "reportedBy": "Tourist",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 58,
+    "location": { "lat": 31.5698, "lng": 74.3120 },
+    "type": "Harassment",
+    "timestamp": "2024-01-14T17:30:00Z",
+    "area": "Data Darbar",
+    "description": "Public place harassment",
+    "reportedBy": "Visitor",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 59,
+    "location": { "lat": 31.4700, "lng": 74.2709 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T11:45:00Z",
+    "area": "Johar Town",
+    "description":  "ATM card theft",
+    "reportedBy": "Account Holder",
+    "status":  "FIR Registered"
+  },
+  {
+    "id":  60,
+    "location":  { "lat": 31.5207, "lng": 74.3490 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T08:15:00Z",
+    "area": "Gulberg II",
+    "description": "One-way violation",
+    "reportedBy": "Traffic Warden",
+    "status":  "Challan Issued"
+  },
+  {
+    "id": 61,
+    "location": { "lat": 31.4592, "lng": 74.4011 },
+    "type": "Assault",
+    "timestamp":  "2024-01-15T20:20:00Z",
+    "area": "DHA Phase 2",
+    "description": "Bar fight incident",
+    "reportedBy":  "Security",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  62,
+    "location":  { "lat": 31.5092, "lng": 74.3009 },
+    "type": "Robbery",
+    "timestamp":  "2024-01-15T23:00:00Z",
+    "area": "Allama Iqbal Town",
+    "description": "Late night robbery",
+    "reportedBy": "Victim",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 63,
+    "location": { "lat": 31.4900, "lng": 74.3384 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T01:30:00Z",
+    "area": "Garden Town",
+    "description": "Commercial burglary",
+    "reportedBy": "Shop Owner",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 64,
+    "location": { "lat": 31.5489, "lng": 74.3192 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-15T02:00:00Z",
+    "area": "Shadman",
+    "description": "Drug dealing caught",
+    "reportedBy":  "Police Patrol",
+    "status": "Arrested"
+  },
+  {
+    "id": 65,
+    "location": { "lat": 31.5139, "lng": 74.3514 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T14:45:00Z",
+    "area": "MM Alam Road",
+    "description": "Restaurant theft",
+    "reportedBy": "Manager",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 66,
+    "location": { "lat": 31.5154, "lng": 74.3534 },
+    "type": "Fraud",
+    "timestamp": "2024-01-13T12:00:00Z",
+    "area": "Gulberg I",
+    "description": "Business fraud case",
+    "reportedBy":  "Partner",
+    "status": "Investigation Started"
+  },
+  {
+    "id": 67,
+    "location": { "lat": 31.4514, "lng": 74.4056 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T09:30:00Z",
+    "area": "DHA Phase 3",
+    "description": "Mobile use while driving",
+    "reportedBy": "Traffic Police",
+    "status": "Challan Issued"
+  },
+  {
+    "id": 68,
+    "location": { "lat":  31.4699, "lng": 74.4120 },
+    "type": "Harassment",
+    "timestamp": "2024-01-14T18:45:00Z",
+    "area": "DHA Phase 4",
+    "description": "Online harassment",
+    "reportedBy": "Victim",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 69,
+    "location": { "lat":  31.4781, "lng": 74.4056 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T19:30:00Z",
+    "area": "DHA Phase 5",
+    "description": "Physical altercation",
+    "reportedBy": "Witness",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 70,
+    "location": { "lat": 31.4850, "lng": 74.4234 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T12:15:00Z",
+    "area": "DHA Phase 6",
+    "description": "Garden equipment theft",
+    "reportedBy": "Homeowner",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 71,
+    "location": { "lat": 31.4724, "lng": 74.3159 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T02:45:00Z",
+    "area": "Model Town Ext",
+    "description": "School burglary",
+    "reportedBy": "Principal",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 72,
+    "location": { "lat": 31.4945, "lng": 74.2931 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-15T01:00:00Z",
+    "area": "Jubilee Town",
+    "description":  "Narcotics seizure",
+    "reportedBy": "Police",
+    "status": "Arrested"
+  },
+  {
+    "id":  73,
+    "location":  { "lat": 31.5170, "lng": 74.2889 },
+    "type": "Robbery",
+    "timestamp": "2024-01-15T23:30:00Z",
+    "area": "Muslim Town",
+    "description": "Street mugging",
+    "reportedBy": "Victim",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  74,
+    "location":  { "lat": 31.5281, "lng": 74.2717 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T13:30:00Z",
+    "area": "Sabzazar",
+    "description":  "Electricity cable theft",
+    "reportedBy": "LESCO",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 75,
+    "location": { "lat": 31.4781, "lng": 74.2417 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T10:00:00Z",
+    "area": "EME Society",
+    "description":  "Triple riding violation",
+    "reportedBy":  "Traffic Police",
+    "status": "Challan Issued"
+  },
+  {
+    "id": 76,
+    "location": { "lat": 31.4892, "lng": 74.2559 },
+    "type": "Fraud",
+    "timestamp": "2024-01-13T13:15:00Z",
+    "area": "PIA Housing Society",
+    "description": "Investment scam",
+    "reportedBy": "Investor",
+    "status": "Investigation Started"
+  },
+  {
+    "id": 77,
+    "location": { "lat": 31.4520, "lng": 74.2336 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T04:15:00Z",
+    "area": "Wapda Town",
+    "description":  "Office break-in",
+    "reportedBy": "Employee",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  78,
+    "location":  { "lat": 31.4642, "lng": 74.2489 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T18:45:00Z",
+    "area": "Tech Society",
+    "description": "Neighbor dispute",
+    "reportedBy": "Resident",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 79,
+    "location": { "lat": 31.5407, "lng": 74.3119 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T11:30:00Z",
+    "area": "Lahore Cantonment",
+    "description":  "Military equipment theft",
+    "reportedBy": "Army Personnel",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  80,
+    "location":  { "lat": 31.5689, "lng": 74.3145 },
+    "type": "Robbery",
+    "timestamp":  "2024-01-15T21:45:00Z",
+    "area": "Anarkali",
+    "description":  "Jewelry shop robbery",
+    "reportedBy": "Owner",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  81,
+    "location":  { "lat": 31.5750, "lng": 74.3220 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-15T00:45:00Z",
+    "area": "Lakshmi Chowk",
+    "description": "Drug peddler caught",
+    "reportedBy": "Police",
+    "status": "Arrested"
+  },
+  {
+    "id":  82,
+    "location":  { "lat": 31.5892, "lng": 74.3272 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T10:45:00Z",
+    "area": "Badami Bagh",
+    "description": "Warehouse theft",
+    "reportedBy": "Manager",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 83,
+    "location": { "lat": 31.5839, "lng": 74.3267 },
+    "type": "Harassment",
+    "timestamp": "2024-01-14T16:30:00Z",
+    "area": "Railway Station",
+    "description": "Platform harassment",
+    "reportedBy": "Passenger",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  84,
+    "location":  { "lat": 31.5587, "lng": 74.2976 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T08:30:00Z",
+    "area": "Mozang",
+    "description": "Red light jumping",
+    "reportedBy":  "Traffic Warden",
+    "status":  "Challan Issued"
+  },
+  {
+    "id": 85,
+    "location": { "lat": 31.6120, "lng": 74.3686 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T20:30:00Z",
+    "area": "Shahdara",
+    "description":  "Gang fight",
+    "reportedBy": "Police",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  86,
+    "location":  { "lat": 31.5553, "lng": 74.2848 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T14:00:00Z",
+    "area": "Ravi Road",
+    "description":  "Auto parts theft",
+    "reportedBy": "Mechanic",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 87,
+    "location": { "lat": 31.5734, "lng": 74.3381 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T03:00:00Z",
+    "area": "Samanabad",
+    "description": "House burglary",
+    "reportedBy": "Resident",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  88,
+    "location":  { "lat": 31.4756, "lng": 74.2589 },
+    "type": "Fraud",
+    "timestamp": "2024-01-13T14:00:00Z",
+    "area": "Kot Lakhpat",
+    "description": "Employment fraud",
+    "reportedBy": "Job Seeker",
+    "status": "Investigation Started"
+  },
+  {
+    "id":  89,
+    "location":  { "lat": 31.6072, "lng": 74.3420 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-15T01:45:00Z",
+    "area": "Shalimar Town",
+    "description": "Heroin seizure",
+    "reportedBy": "Police",
+    "status": "Arrested"
+  },
+  {
+    "id": 90,
+    "location": { "lat": 31.5978, "lng": 74.3559 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T12:20:00Z",
+    "area": "Baghbanpura",
+    "description":  "Crop theft from field",
+    "reportedBy":  "Farmer",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 91,
+    "location": { "lat": 31.5199, "lng": 74.3645 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T09:15:00Z",
+    "area": "Thokar Niaz Baig",
+    "description": "Overloading violation",
+    "reportedBy":  "Traffic Police",
+    "status": "Challan Issued"
+  },
+  {
+    "id": 92,
+    "location": { "lat": 31.3864, "lng": 74.2195 },
+    "type": "Burglary",
+    "timestamp":  "2024-01-14T02:15:00Z",
+    "area": "Valencia Town",
+    "description": "Villa break-in",
+    "reportedBy": "Security",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  93,
+    "location":  { "lat": 31.3400, "lng": 74.1956 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T19:15:00Z",
+    "area": "Bahria Town",
+    "description":  "Road rage incident",
+    "reportedBy": "Driver",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 94,
+    "location": { "lat": 31.4559, "lng": 74.3309 },
+    "type": "Harassment",
+    "timestamp": "2024-01-14T17:45:00Z",
+    "area": "Sui Gas Society",
+    "description": "Cyber harassment",
+    "reportedBy": "Victim",
+    "status": "FIR Registered"
+  },
+  {
+    "id": 95,
+    "location": { "lat":  31.5170, "lng": 74.3534 },
+    "type": "Robbery",
+    "timestamp": "2024-01-15T22:30:00Z",
+    "area": "Fortress Stadium",
+    "description": "Parking lot robbery",
+    "reportedBy": "Victim",
+    "status": "Under Investigation"
+  },
+  {
+    "id": 96,
+    "location": { "lat": 31.4881, "lng": 74.3431 },
+    "type": "Theft",
+    "timestamp":  "2024-01-15T13:45:00Z",
+    "area": "Barkat Market",
+    "description": "Market stall theft",
+    "reportedBy": "Vendor",
+    "status": "FIR Registered"
+  },
+  {
+    "id":  97,
+    "location":  { "lat": 31.5092, "lng": 74.3447 },
+    "type": "Drug Related",
+    "timestamp": "2024-01-15T02:15:00Z",
+    "area": "Main Boulevard",
+    "description": "Drug trafficking case",
+    "reportedBy":  "Police",
+    "status":  "Arrested"
+  },
+  {
+    "id": 98,
+    "location": { "lat": 31.5009, "lng": 74.3264 },
+    "type": "Fraud",
+    "timestamp": "2024-01-13T11:00:00Z",
+    "area": "Jail Road",
+    "description": "Insurance fraud",
+    "reportedBy": "Company",
+    "status": "Investigation Started"
+  },
+  {
+    "id": 99,
+    "location": { "lat": 31.5285, "lng": 74.3416 },
+    "type": "Traffic Violation",
+    "timestamp":  "2024-01-15T10:45:00Z",
+    "area": "Gulberg III",
+    "description": "Seatbelt violation",
+    "reportedBy": "Traffic Warden",
+    "status":  "Challan Issued"
+  },
+  {
+    "id": 100,
+    "location": { "lat": 31.5041, "lng": 74.3347 },
+    "type": "Assault",
+    "timestamp": "2024-01-15T20:00:00Z",
+    "area": "Defence (Cantt)",
+    "description": "Club incident",
+    "reportedBy":  "Security",
+    "status": "FIR Registered"
+  }
+]
